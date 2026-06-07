@@ -1,1 +1,480 @@
-Hello World ZenStride!
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZenStride | Premium Sports Socks Manufacturer</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:#fff;
+color:#111;
+line-height:1.6;
+}
+
+header{
+background:#000;
+color:#fff;
+padding:18px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:999;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+letter-spacing:1px;
+}
+
+nav{
+display:flex;
+gap:30px;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+font-size:15px;
+}
+
+.hero{
+height:95vh;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1800&auto=format&fit=crop');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+padding:0 60px;
+color:#fff;
+}
+
+.hero-content{
+max-width:720px;
+}
+
+.hero h1{
+font-size:78px;
+line-height:1.05;
+margin-bottom:24px;
+font-weight:800;
+}
+
+.hero span{
+color:#b4ff2b;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:36px;
+}
+
+.btn-group{
+display:flex;
+gap:20px;
+}
+
+.btn{
+padding:16px 34px;
+border-radius:4px;
+font-weight:bold;
+text-decoration:none;
+display:inline-block;
+}
+
+.btn-primary{
+background:#b4ff2b;
+color:#000;
+}
+
+.btn-secondary{
+border:1px solid #fff;
+color:#fff;
+}
+
+.section{
+padding:90px 60px;
+}
+
+.section-title{
+font-size:48px;
+margin-bottom:20px;
+font-weight:800;
+}
+
+.section-sub{
+color:#666;
+margin-bottom:50px;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:24px;
+margin-top:-60px;
+padding:0 60px;
+position:relative;
+z-index:10;
+}
+
+.stat-box{
+background:#fff;
+padding:30px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+border-radius:8px;
+text-align:center;
+}
+
+.stat-box h3{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:#fff;
+border:1px solid #eee;
+border-radius:10px;
+overflow:hidden;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.card img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+
+.card-content{
+padding:24px;
+}
+
+.card h3{
+font-size:24px;
+margin-bottom:12px;
+}
+
+.badge{
+display:inline-block;
+padding:6px 12px;
+background:#f2f2f2;
+border-radius:30px;
+font-size:12px;
+margin-bottom:14px;
+}
+
+.features{
+background:#111;
+color:#fff;
+}
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:24px;
+}
+
+.feature{
+padding:30px;
+border:1px solid #333;
+border-radius:10px;
+}
+
+.feature h3{
+margin-bottom:14px;
+font-size:24px;
+}
+
+.customization{
+background:#f7f7f7;
+}
+
+.custom-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:24px;
+}
+
+.custom-box{
+background:#fff;
+padding:28px;
+border-radius:8px;
+border:1px solid #eee;
+}
+
+.contact{
+background:#000;
+color:#fff;
+text-align:center;
+}
+
+.contact h2{
+margin-bottom:20px;
+}
+
+.contact p{
+font-size:20px;
+margin-bottom:12px;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+color:#fff;
+width:70px;
+height:70px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+font-size:32px;
+text-decoration:none;
+box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+footer{
+padding:30px;
+background:#111;
+color:#999;
+text-align:center;
+}
+
+@media(max-width:768px){
+
+header{
+padding:20px;
+flex-direction:column;
+gap:20px;
+}
+
+.hero{
+padding:0 20px;
+height:85vh;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.section{
+padding:60px 20px;
+}
+
+.stats{
+padding:0 20px;
+}
+
+.btn-group{
+flex-direction:column;
+}
+
+nav{
+flex-wrap:wrap;
+justify-content:center;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">ZENSTRIDE</div>
+
+<nav>
+<a href="#">HOME</a>
+<a href="#">PRODUCTS</a>
+<a href="#">OEM/ODM</a>
+<a href="#">ABOUT</a>
+<a href="#">CONTACT</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+
+<h1>
+PROFESSIONAL <span>SPORTS SOCKS</span> MANUFACTURER
+</h1>
+
+<p>
+OEM & ODM Services · Custom Logo · Low MOQ · Fast Global Shipping
+</p>
+
+<div class="btn-group">
+<a href="#" class="btn btn-primary">VIEW PRODUCTS</a>
+<a href="#" class="btn btn-secondary">GET QUOTE</a>
+</div>
+
+</div>
+</section>
+
+<section class="stats">
+
+<div class="stat-box">
+<h3>15+</h3>
+<p>Years Experience</p>
+</div>
+
+<div class="stat-box">
+<h3>200+</h3>
+<p>Advanced Machines</p>
+</div>
+
+<div class="stat-box">
+<h3>500+</h3>
+<p>Global Clients</p>
+</div>
+
+<div class="stat-box">
+<h3>100%</h3>
+<p>QC Inspection</p>
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">OUR PRODUCT COLLECTION</h2>
+<p class="section-sub">
+High-performance custom sports socks for every sport and activity.
+</p>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?q=80&w=1200&auto=format&fit=crop">
+
+<div class="card-content">
+<div class="badge">OEM AVAILABLE</div>
+<h3>Football Socks</h3>
+<p>Breathable compression football socks with custom logo support.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1514996937319-344454492b37?q=80&w=1200&auto=format&fit=crop">
+
+<div class="card-content">
+<div class="badge">HOT PRODUCT</div>
+<h3>Grip Socks</h3>
+<p>Anti-slip grip socks for yoga, pilates and football training.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop">
+
+<div class="card-content">
+<div class="badge">CUSTOM COLORS</div>
+<h3>Running Socks</h3>
+<h3>Running Socks</h3>
+<p>Moisture-wicking running socks with arch support cushioning.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="section features">
+
+<h2 class="section-title">WHY CHOOSE ZENSTRIDE</h2>
+
+<div class="feature-grid">
+
+<div class="feature">
+<h3>OEM / ODM Support</h3>
+<p>Custom logo, material, packaging and color matching available.</p>
+</div>
+
+<div class="feature">
+<h3>Fast Sampling</h3>
+<p>Quick sample production with professional design support.</p>
+</div>
+
+<div class="feature">
+<h3>Global Shipping</h3>
+<p>Worldwide delivery service for Amazon, wholesale and brands.</p>
+</div>
+
+<div class="feature">
+<h3>Factory Direct</h3>
+<p>Competitive factory pricing with stable production capacity.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section customization">
+
+<h2 class="section-title">OEM / ODM CUSTOMIZATION</h2>
+
+<div class="custom-grid">
+
+<div class="custom-box">
+<h3>Custom Logo</h3>
+<p>Jacquard, embroidery and printing logo options.</p>
+</div>
+
+<div class="custom-box">
+<h3>Custom Material</h3>
+<p>Cotton, nylon, polyester, bamboo and spandex.</p>
+</div>
+
+<div class="custom-box">
+<h3>Custom Packaging</h3>
+<p>Hang tag, zipper bag, gift box and retail packaging.</p>
+</div>
+
+<div class="custom-box">
+<h3>Custom Colors</h3>
+<p>Pantone color matching and full color customization.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section contact">
+
+<h2 class="section-title">CONTACT US</h2>
+
+<p>Email: sales@zenstride.com</p>
+<p>WhatsApp: +1 888 888 8888</p>
+<p>Professional Sports Socks OEM Manufacturer</p>
+
+</section>
+
+<a href="#" class="whatsapp">💬</a>
+
+<footer>
+© 2026 ZENSTRIDE SPORTS SOCKS MANUFACTURER
+</footer>
+
+</body>
+</html>
